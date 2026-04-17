@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Survey Assignment</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+  <h1>Hexaware Technologies</h1>
+  <form>
+    <div id="personal-info">
+      <fieldset>
+        <legend>Personal Information</legend>
+
+        <label for="name">Full Name :-</label>
+        <input id="name" name="name" type="text" placeholder="Eg:-Jahn Silva">
+
+        <label for="email">Email Address :-</label>
+        <input id="email" name="email" type="email" placeholder="Eg:-example123@gmail.com">
+
+        <label for="mobile-number">Phone Number :-</label>
+        <input id="mobile-number" name="mobile-number" type="tel" placeholder="Eg:-94771234567">
+
+        <!-- Radio buttons in a row -->
+        <div class="radio-group">
+          <input id="female" name="gender" class="gender" type="radio">
+          <label for="female">Female</label>
+          <input id="male" name="gender" class="gender" type="radio">
+          <label for="male">Male</label>
+        </div>
+      </fieldset>
+    </div>
+
+    <div id="work-related">
+      <fieldset>
+        <legend>Work Information</legend>
+
+        <label for="qualification">Qualification:</label>
+        <select id="qualification" name="qualification">
+          <option selected disabled>--Select Qualification--</option>
+          <option value="highschool">High School</option>
+          <option value="diploma">Diploma</option>
+          <option value="bachelor">Bachelor's Degree</option>
+          <option value="master">Master's Degree</option>
+          <option value="phd">PhD</option>
+        </select>
+
+        <!-- Checkboxes in a row -->
+        <div class="checkbox-group">
+          <input type="checkbox" id="webdev" name="interest" value="webdev">
+          <label for="webdev">Web Development</label>
+
+          <input type="checkbox" id="datasci" name="interest" value="datasci">
+          <label for="datasci">Data Science</label>
+
+          <input type="checkbox" id="design" name="interest" value="design">
+          <label for="design">UI/UX Design</label>
+
+          <input type="checkbox" id="marketing" name="interest" value="marketing">
+          <label for="marketing">Digital Marketing</label>
+        </div>
+
+        <br><br>
+        <label for="experience" class="experience">Work Experience:</label><br><br>
+        <textarea id="experience" name="experience" rows="5" cols="40" placeholder="Describe your work experience here..."></textarea>
+      </fieldset>
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>

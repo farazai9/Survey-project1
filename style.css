@@ -1,0 +1,182 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: lightblue;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  padding-bottom: 30px;
+}
+
+h1 {
+  text-align: center;
+}
+
+#personal-info,
+#work-related {
+  margin-bottom: 20px;
+}
+
+label {
+  margin-right: 10px;
+}
+
+input {
+  margin-bottom: 15px;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="password"],
+input[type="email"] {
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 6px;
+  width: 90%;
+}
+
+input[type="text"]:focus,
+input[type="tel"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus {
+  border: 1px solid aqua;
+  border-radius: 5px;
+  outline: none;
+}
+
+fieldset {
+  width: 500px;
+  text-align: center;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: white;
+}
+
+textarea {
+  border: 3px solid black;
+  border-radius: 5px;
+  padding: 6px;
+  width: 90%;
+}
+
+textarea:focus {
+  border: 3px solid aqua;
+  border-radius: 5px;
+  outline: none;
+}
+
+/* Radio buttons */
+.radio-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+input[type="radio"] {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #333;
+  border-radius: 50%;
+  position: relative;
+  vertical-align: middle;
+}
+
+input[type="radio"]:checked {
+  background-color: aqua;
+}
+
+input[type="radio"]:checked::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 4px;
+  left: 4px;
+}
+
+/* Checkboxes */
+.checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #333;
+  border-radius: 4px;
+  position: relative;
+  vertical-align: middle;
+}
+
+input[type="checkbox"]:checked {
+  background-color: aqua;
+  border-color: aqua;
+}
+
+input[type="checkbox"]:checked::after {
+  content: "✔";
+  color: white;
+  font-size: 14px;
+  position: absolute;
+  top: -2px;
+  left: 2px;
+}
+
+input[type="checkbox"]:focus,
+input[type="radio"]:focus {
+  outline: none;
+  box-shadow: 0 0 3px aqua;
+}
+
+/* Submit button */
+button[type="submit"] {
+  background-color: aqua;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+  width: 200px;
+  margin-bottom: 30px;
+}
+
+button[type="submit"]:hover {
+  background-color: darkblue;
+}
+
+button[type="submit"]:focus {
+  outline: none;
+  box-shadow: 0 0 5px aqua;
+}
+
+/* Center select dropdown */
+select {
+  display: block;
+  margin: 10px auto;
+  padding: 6px;
+  border: 1px solid black;
+  border-radius: 5px;
+  width: 90%;
+}
+
+select:focus {
+  border: 1px solid aqua;
+  outline: none;
+}
